@@ -2076,3 +2076,5 @@ mod tests {
         assert_eq!(env!("CARGO_PKG_VERSION_MINOR"), RV_API_MINOR.to_string());
     }
 }
+
+// CI smoke test: plugin-api change only.
