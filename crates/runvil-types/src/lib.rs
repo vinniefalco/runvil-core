@@ -96,3 +96,5 @@ pub use crate::tool::protocol::{
     ToolArgumentNames, ToolArguments, ToolCall, ToolExecutor, ToolOffer, ToolReply, ToolReplyPart,
     make_schema_error, validate_tool_schema,
 };
+
+// CI smoke test: core change only.
